@@ -6,5 +6,4 @@ temp/
 .vvp
 .vcd
 tb/out
-doc
 *.zip
