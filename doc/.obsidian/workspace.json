@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "workflow/debug.md",
-                "mode": "source",
+                "file": "hard/Dock.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "debug"
+              "title": "Dock"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 333.50152587890625
+    "width": 251.50152587890625
   },
   "right": {
     "id": "d46ce9e2b9d26820",
@@ -177,9 +177,13 @@
       "templates:Insert template": false
     }
   },
-  "active": "45b3736f2ff6134a",
+  "active": "1ba8d4d073b76a91",
   "lastOpenFiles": [
     "hard/GW5AT-LV60PG484AES.md",
+    "hard/SOM.md",
+    "hard/Dock.md",
+    "_files/SOM/tang_mega_60k_30353_schematics.pdf",
+    "workflow/debug.md",
     "_files/stm32h7/en.STM32H7-Peripheral-Serial_Peripheral_interface_SPI.pdf",
     "_files/GW5AT-LV60PG484AES",
     "index.md",
@@ -194,7 +198,6 @@
     "hard/stm32h7.md",
     "templates/Заметка.md",
     "hard/esp32.md",
-    "workflow/debug.md",
     "workflow/python-autoformat.md",
     "workflow/gitmodules.md",
     "workflow/docs.md",
