@@ -1,0 +1,11 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5AT-60B" pn="GW5AT-LV60PG484AES">gw5at60b-009</Device>
+    <FileList>
+        <File path="src/led.sv" type="file.verilog" enable="1"/>
+        <File path="src/robot-fpga.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>

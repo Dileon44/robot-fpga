@@ -1,0 +1,13 @@
+//Copyright (C)2014-2025 Gowin Semiconductor Corporation.
+//All rights reserved. 
+//File Title: Physical Constraints file
+//Tool Version: V1.9.11.03 (64-bit)
+//Part Number: GW5AT-LV60PG484AES
+//Device: GW5AT-60
+//Device Version: B
+//Created Time: Sat 08 09 15:13:58 2025
+
+IO_LOC "led_o" R18;
+IO_PORT "led_o" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "clk_i" V22;
+IO_PORT "clk_i" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;

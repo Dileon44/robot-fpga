@@ -1,0 +1,10 @@
+gwsynthesis/
+pnr/
+temp/
+*.gprj.user
+*.mod
+.vvp
+.vcd
+tb/out
+doc
+*.zip
